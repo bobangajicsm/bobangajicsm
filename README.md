@@ -1,5 +1,5 @@
 <p align="center">
-<img src="./assets/header.svg?v=4" width="100%" alt="Hi, I'm Slobodan Gajic - Senior Software Engineer, React and Python"/>
+<img src="./assets/header.svg?v=5" width="100%" alt="Hi, I'm Slobodan Gajic - Senior Software Engineer, React and Python"/>
 </p>
 
 <p align="center">
@@ -12,9 +12,9 @@
 <br/>
 
 <p align="center">
-<img src="./assets/tile-experience.svg?v=4" width="32%" alt="10+ years shipping frontend since 2014"/>
-<img src="./assets/tile-community.svg?v=4" width="32%" alt="Code with Sloba - 250k+ devs following my tutorials"/>
-<a href="https://www.upwork.com/agencies/1528610843309731840/"><img src="./assets/tile-upwork.svg?v=4" width="32%" alt="Top Rated Plus on Upwork, 60+ projects"/></a>
+<img src="./assets/tile-experience.svg?v=5" width="32%" alt="10+ years building for the web since 2014"/>
+<img src="./assets/tile-community.svg?v=5" width="32%" alt="Code with Sloba - 250k+ devs following my tutorials"/>
+<a href="https://www.upwork.com/agencies/1528610843309731840/"><img src="./assets/tile-upwork.svg?v=5" width="32%" alt="Top Rated Plus on Upwork, 60+ projects"/></a>
 </p>
 
 ## About me
