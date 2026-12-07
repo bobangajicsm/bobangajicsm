@@ -1,34 +1,33 @@
 <p align="center">
-<a href="https://www.2m-webstudio.com"><img src="./assets/header.svg" width="100%" alt="Hi, I'm Slobodan Gajic - Web Designer and Developer at 2M Web Studio"/></a>
+<img src="./assets/header.svg" width="100%" alt="Hi, I'm Slobodan Gajic - Senior Frontend Engineer, React and Python"/>
 </p>
 
 <p align="center">
-<a href="https://www.2m-webstudio.com"><img src="https://img.shields.io/badge/Website-2M%20Web%20Studio-7A3BFF?style=for-the-badge&logo=googlechrome&logoColor=fff"/></a>
 <a href="https://www.linkedin.com/in/slobodan-gajic/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNC40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2BCg%3D%3D"/></a>
-<a href="https://www.upwork.com/agencies/1528610843309731840/"><img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=fff"/></a>
-<a href="https://www.youtube.com/@Sloba2MWebStudio"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=fff"/></a>
+<a href="mailto:freelancerslobodan@gmail.com"><img src="https://img.shields.io/badge/Email-7A3BFF?style=for-the-badge&logo=gmail&logoColor=fff"/></a>
+<a href="https://www.2m-webstudio.com/portfolio"><img src="https://img.shields.io/badge/Portfolio-1F1240?style=for-the-badge&logo=googlechrome&logoColor=fff"/></a>
 <a href="https://x.com/sloba_2m"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=fff"/></a>
 </p>
 
 <br/>
 
 <p align="center">
-<a href="https://www.upwork.com/agencies/1528610843309731840/"><img src="./assets/tile-upwork.svg" width="32%" alt="Top Rated Plus on Upwork, 60+ projects, 4.9 rating"/></a>
-<a href="https://www.youtube.com/@Sloba2MWebStudio"><img src="./assets/tile-community.svg" width="32%" alt="Code with Sloba - 250k+ devs following my tutorials"/></a>
-<a href="https://www.2m-webstudio.com"><img src="./assets/tile-experience.svg" width="32%" alt="Building for the web since 2014, designer and senior developer"/></a>
+<img src="./assets/tile-experience.svg" width="32%" alt="10+ years shipping frontend since 2014"/>
+<img src="./assets/tile-community.svg" width="32%" alt="Code with Sloba - 250k+ devs following my tutorials"/>
+<a href="https://www.upwork.com/agencies/1528610843309731840/"><img src="./assets/tile-upwork.svg" width="32%" alt="Top Rated Plus on Upwork, 60+ projects"/></a>
 </p>
 
 ## About me
 
-I've been building for the web since 2014. Started as a frontend developer, and over the years ended up doing both sides of the job: I design the site and I write the code. No handoff, nothing lost between Figma and production.
+I'm a senior frontend engineer with 10+ years of building for the web. I started in 2014, I have a Bachelor's in Computer Engineering, and most of my career has been turning product ideas and designs into fast, clean interfaces with React, Next.js, Angular and TypeScript.
 
-These days I run [2M Web Studio](https://www.2m-webstudio.com), where my team and I build websites that actually bring in leads. Fast, clean, easy to find on Google, and made to turn visitors into calls and booked jobs. I don't sell a specific tool. React, Next.js, Webflow, a headless CMS, whatever fits the project and the business behind it.
+I care about the stuff users actually feel: speed, smooth UI, and code the next developer can read without a headache. I also design, so I speak the designer's language and catch UI problems before they reach production.
 
-I'm Top Rated Plus on Upwork with 60+ projects shipped, a Certified Webflow Partner, and I've written for Toptal.
+Lately I've been going deeper on the backend with Python and FastAPI, so I can own a feature end to end, from the API to the screen.
 
-I also teach. As Code with Sloba I share JavaScript, React and Angular tips with 250k+ developers across YouTube, Instagram and LinkedIn.
+Outside of work I teach. As Code with Sloba I share JavaScript, React and Angular tips with 250k+ developers on YouTube, Instagram and LinkedIn. I've written for Toptal and shipped 60+ freelance projects as a Top Rated Plus developer on Upwork.
 
-Need a website that pulls its weight? Have a look at [2m-webstudio.com](https://www.2m-webstudio.com).
+Open to senior frontend and software engineer roles, remote, contract or full-time. Easiest way to reach me is [LinkedIn](https://www.linkedin.com/in/slobodan-gajic/) or [freelancerslobodan@gmail.com](mailto:freelancerslobodan@gmail.com).
 
 ## Tech I work with
 
@@ -39,8 +38,8 @@ Need a website that pulls its weight? Have a look at [2m-webstudio.com](https://
 ![Angular](https://img.shields.io/badge/-Angular-DD0031?logo=angular&logoColor=white)
 ![RxJS](https://img.shields.io/badge/-RxJS-B7178C?logo=reactivex&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-5FA04E?logo=nodedotjs&logoColor=white)
-![Webflow](https://img.shields.io/badge/-Webflow-146EF5?logo=webflow&logoColor=white)
-![Sanity](https://img.shields.io/badge/-Sanity-F03E2F?logo=sanity&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/-FastAPI-009688?logo=fastapi&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?logo=tailwindcss&logoColor=white)
 ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white)
