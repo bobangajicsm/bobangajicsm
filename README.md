@@ -1,5 +1,5 @@
 <p align="center">
-<img src="./assets/header.svg?v=3" width="100%" alt="Hi, I'm Slobodan Gajic - Senior Frontend Engineer, React and Python"/>
+<img src="./assets/header.svg?v=4" width="100%" alt="Hi, I'm Slobodan Gajic - Senior Software Engineer, React and Python"/>
 </p>
 
 <p align="center">
@@ -12,14 +12,14 @@
 <br/>
 
 <p align="center">
-<img src="./assets/tile-experience.svg?v=3" width="32%" alt="10+ years shipping frontend since 2014"/>
-<img src="./assets/tile-community.svg?v=3" width="32%" alt="Code with Sloba - 250k+ devs following my tutorials"/>
-<a href="https://www.upwork.com/agencies/1528610843309731840/"><img src="./assets/tile-upwork.svg?v=3" width="32%" alt="Top Rated Plus on Upwork, 60+ projects"/></a>
+<img src="./assets/tile-experience.svg?v=4" width="32%" alt="10+ years shipping frontend since 2014"/>
+<img src="./assets/tile-community.svg?v=4" width="32%" alt="Code with Sloba - 250k+ devs following my tutorials"/>
+<a href="https://www.upwork.com/agencies/1528610843309731840/"><img src="./assets/tile-upwork.svg?v=4" width="32%" alt="Top Rated Plus on Upwork, 60+ projects"/></a>
 </p>
 
 ## About me
 
-I'm a senior frontend engineer with 10+ years of building for the web. I started in 2014, I have a Bachelor's in Computer Engineering, and most of my career has been turning product ideas and designs into fast, clean interfaces with React, Next.js, Angular and TypeScript.
+I'm a senior software engineer with 10+ years of building for the web. I started in 2014, I have a Bachelor's in Computer Engineering, and most of my career has been turning product ideas and designs into fast, clean interfaces with React, Next.js, Angular and TypeScript.
 
 I care about the stuff users actually feel: speed, smooth UI, and code the next developer can read without a headache. I also design, so I speak the designer's language and catch UI problems before they reach production.
 
